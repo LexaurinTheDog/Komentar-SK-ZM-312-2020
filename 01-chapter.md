@@ -2,19 +2,26 @@
 
 ### § 1
 **Doslovné znenie:**
-> (1) Tento zákon upravuje výkon rozhodnutia o zaistení majetku vydaných
-> a) v trestnom konaní vrátane výkonu rozhodnutia o zaistení majetku v rámci medzinárodnej spolupráce justičných orgánov v trestných veciach,
+
+> (1) Tento zákon upravuje výkon rozhodnutí o zaistení majetku vydaných
+>
+> a) v trestnom konaní vrátane výkonu rozhodnutí o zaistení majetku v rámci medzinárodnej spolupráce justičných orgánov v trestných veciach,
+>
 > b) pri správe daní,
+>
 > c) pri preukazovaní pôvodu majetku,1)
+>
 > d) pri vykonávaní medzinárodných sankcií.2)
 >
 > (2) Tento zákon ďalej upravuje správu majetku zaisteného podľa odseku 1 okrem zaistených vecí, ktoré sú potrebné na účely vykonania dôkazu, alebo ak povinnosť jeho zaistenia je príslušnému orgánu uložená právnym predpisom.3)
 >
 > (3) Na postup príslušného orgánu sa použijú ustanovenia § 3 až 9, ak osobitný predpis neustanovuje inak.4)
 
-Ustanovenie § 1 vymedzuje vecný rozsah pôsobnosti zákona a plní funkciu jeho legislatívneho vstupu. Odsek 1 taxatívne vymenúva štyri právne rámce, v ktorých môže byť vydané rozhodnutie o zaistení majetku a na ktoré sa zákon vzťahuje: trestné konanie vrátane medzinárodnej justičnej spolupráce, správu daní, konanie o preukazovaní pôvodu majetku a vykonávanie medzinárodných sankcií. Zákon tak nepredstavuje samostatný hmotnoprávny predpis, ktorý by zakladal dôvody zaistenia majetku — tie sú upravené v jednotlivých osobitných predpisoch (Trestný poriadok, daňový poriadok, zákon o preukazovaní pôvodu majetku, sankčný zákon) — ale procesný rámec, ktorý sa aplikuje na výkon už vydaného rozhodnutia bez ohľadu na to, ktorý z týchto štyroch právnych režimov ho vyvolal. Táto zjednocujúca funkcia je kľúčová pre pochopenie celej štruktúry zákona: namiesto duplicitnej úpravy výkonu zaistenia v každom z dotknutých predpisov osobitne zákonodarca vytvoril jednotný procesný a organizačný rámec, ktorý sa uplatní univerzálne.
+Ustanovenie § 1 vymedzuje vecný rozsah pôsobnosti zákona a plní funkciu jeho legislatívneho vstupu. V konsolidovanom znení účinnom od 30. 12. 2024 odsek 1 hovorí o výkone „rozhodnutí“ o zaistení majetku v množnom čísle, a to v úvodnej vete aj v písmene a). Citované doslovné znenie bolo preto zosúladené s oficiálnym textom zverejneným na Slov-Lexe. Formulácia len zdôrazňuje, že zákon sa vzťahuje na všetky rozhodnutia o zaistení vydané v uvedených režimoch. Vecný rozsah pôsobnosti ani počet režimov sa tým nemení. Názov zákona naďalej používa jednotné číslo („o výkone rozhodnutia o zaistení majetku“).
 
-Odsek 2 rozširuje pôsobnosť zákona nad rámec samotného výkonu rozhodnutia o zaistení aj na následnú správu zaisteného majetku, teda na fázu, ktorá nastupuje po samotnom akte zaistenia a trvá až do jeho zrušenia, predaja alebo iného vysporiadania. Súčasne vymedzuje dve výnimky z pôsobnosti úpravy správy majetku — po prvé veci potrebné na účely vykonania dôkazu (teda veci, ktoré zostávajú v dispozícii orgánov činných v trestnom konaní ako dôkazný materiál a nepodliehajú štandardnému režimu správy zaisteného majetku vykonávanému úradom), a po druhé prípady, keď povinnosť zaistenia veci je príslušnému orgánu uložená osobitným právnym predpisom mimo režimu tohto zákona. Praktický význam tejto výnimky spočíva v tom, že nie každý zaistený majetok automaticky prechádza do správy Úradu pre správu zaisteného majetku — dôkazné veci ostávajú spravidla v dispozícii orgánu, ktorý vedie konanie.
+Odsek 1 taxatívne vymenúva štyri právne rámce, v ktorých môže byť vydané rozhodnutie o zaistení majetku a na ktoré sa zákon vzťahuje: trestné konanie vrátane medzinárodnej justičnej spolupráce, správu daní, konanie o preukazovaní pôvodu majetku a vykonávanie medzinárodných sankcií. Zákon tak nepredstavuje samostatný hmotnoprávny predpis, ktorý by zakladal dôvody zaistenia majetku — tie sú upravené v jednotlivých osobitných predpisoch (Trestný poriadok, daňový poriadok, zákon o preukazovaní pôvodu majetku, sankčný zákon) — ale procesný rámec, ktorý sa aplikuje na výkon už vydaných rozhodnutí bez ohľadu na to, ktorý z týchto štyroch právnych režimov ich vyvolal. Táto zjednocujúca funkcia je kľúčová pre pochopenie celej štruktúry zákona: namiesto duplicitnej úpravy výkonu zaistenia v každom z dotknutých predpisov osobitne zákonodarca vytvoril jednotný procesný a organizačný rámec, ktorý sa uplatní univerzálne.
+
+Odsek 2 rozširuje pôsobnosť zákona nad rámec samotného výkonu rozhodnutia o zaistení aj na následnú správu zaisteného majetku, teda na fázu, ktorá nastupuje po samotnom akte zaistenia a trvá až do jeho zrušenia, predaja alebo iného vysporiadania. Súčasne vymedzuje dve výnimky z pôsobnosti úpravy správy majetku — po prvé veci potrebné na účely vykonania dôkazu (teda veci, ktoré zostávajú v dispozícii orgánov činných v trestnom konaní ako dôkazný materiál a nepodliehajú štandardnému režimu správy zaisteného majetku vykonávanému úradom), a po druhé prípady, keď povinnosť zaistenia veci je príslušnému orgánu uložená osobitným právnym predpisom mimo režimu tohto zákona. Praktický význam týchto výnimiek spočíva v tom, že nie každý zaistený majetok automaticky prechádza do správy Úradu pre správu zaisteného majetku — dôkazné veci ostávajú spravidla v dispozícii orgánu, ktorý vedie konanie.
 
 Odsek 3 zakotvuje subsidiárny charakter všeobecných ustanovení § 3 až 9 vo vzťahu k osobitným predpisom. Ide o typickú legislatívnu techniku, ktorou zákonodarca signalizuje, že tento zákon je procesným rámcom aplikovateľným len tam, kde osobitný predpis neustanovuje vlastný postup — napríklad Trestný poriadok alebo daňový poriadok môžu v konkrétnych otázkach (napríklad lehoty, príslušnosť, opravné prostriedky) obsahovať odlišnú úpravu, ktorá má pred všeobecnou úpravou tohto zákona prednosť. Táto konštrukcia zaručuje, že zákon nezasahuje neprimerane do už existujúcich procesných režimov jednotlivých odvetví práva, ale dopĺňa ich tam, kde chýba výslovná osobitná úprava výkonu zaistenia.
 

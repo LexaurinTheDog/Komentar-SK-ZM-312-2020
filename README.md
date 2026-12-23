@@ -2,7 +2,9 @@
 
 Odborný komentár k slovenskému zákonu o výkone rozhodnutia o zaistení majetku a správe zaisteného majetku — základnému predpisu upravujúcemu postup pri výkone rozhodnutia orgánu verejnej moci o zaistení majetku (vydaného v trestnom konaní vrátane medzinárodnej justičnej spolupráce, pri správe daní, pri preukazovaní pôvodu majetku alebo pri vykonávaní medzinárodných sankcií), ako aj ustanovenie, postavenie a činnosť správcu zaisteného majetku a postup pri nakladaní so zaisteným majetkom. Zákon nadobudol účinnosť 30. decembra 2020. Komentár pokrýva celý zákon (§ 1 – § 20) — **20 paragrafových jednotiek**.
 
-Konsolidované znenie k **30. 12. 2024**, zdroj [slov-lex.sk](https://www.slov-lex.sk/).
+Konsolidované znenie účinné od **30. 12. 2024** (posledná zmena zákonom č. 248/2024 Z. z.), zdroj [slov-lex.sk](https://static.slov-lex.sk/static/SK/ZZ/2020/312/20241230.html).
+
+Komentár bol aktualizovaný na znenie účinné od 30. 12. 2024; prepracované boli ustanovenia § 1. K 23. 12. 2026 portál Slov-Lex neuvádza žiadne budúce znenie zákona.
 
 ## Obsah
 
